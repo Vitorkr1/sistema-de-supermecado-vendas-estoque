@@ -256,7 +256,7 @@ class SistemaApp(ctk.CTk):
         def copiar():
             self.clipboard_clear()
             self.clipboard_append(self.chave_pix)
-            messagebox.showinfo("PIX", "Copiada!")
+            messagebox.showinfo("PIX", "Copiada hehe!")
 
         ctk.CTkButton(chave_frame, text="COPIAR", width=80, command=copiar).pack(side="right")
 
